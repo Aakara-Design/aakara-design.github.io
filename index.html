@@ -115,12 +115,12 @@ document.querySelectorAll("[data-dl],a[href='OFL.txt']").forEach(a=>a.addEventLi
 
 // Visit and download counts. They run only on the live address, and stay hidden if the counter service can't be reached.
 if(location.hostname=="aakara-design.github.io"){
-const api=(m,k)=>fetch(`https://abacus.jasoncameron.dev/${m}/aakara-design.github.io/${k}`,{keepalive:true}).then(r=>r.ok?r.json():r.status==404?{value:0}:Promise.reject()).then(j=>j.value);
+const api=(m,k,t=3)=>fetch(`https://abacus.jasoncameron.dev/${m}/aakara-design.github.io/${k}`,{keepalive:true}).then(r=>r.ok?r.json():r.status==404?{value:0}:Promise.reject()).then(j=>j.value).catch(e=>t?new Promise(w=>setTimeout(w,(4-t)*1500)).then(()=>api(m,k,t-1)):Promise.reject(e));
 const say=(n,w)=>n.toLocaleString("en-IN")+" "+w+(n==1?"":"s"),N={};let V=null;
 const show=()=>{const v=Object.values(N);document.querySelectorAll("[data-n]").forEach(e=>{if(e.dataset.n in N)e.textContent=", "+say(N[e.dataset.n],"download")});
 $("cnt").textContent=[V==null?"":say(V,"visit"),v.length==5?say(v.reduce((a,b)=>a+b,0),"download"):""].filter(Boolean).join(" · ")};
-let seen=false;try{seen=sessionStorage.seen;sessionStorage.seen=1}catch{}
-api(seen?"get":"hit","visits").then(n=>{V=n;show()}).catch(()=>{});
+let seen=false;try{seen=sessionStorage.counted}catch{}
+api(seen?"get":"hit","visits").then(n=>{V=n;show();try{sessionStorage.counted=1}catch{}}).catch(()=>{});
 document.querySelectorAll("[data-dl]").forEach(a=>{const k=a.dataset.dl;api("get",k).then(n=>{N[k]=Math.max(n,N[k]||0);show()}).catch(()=>{});
 a.addEventListener("click",()=>api("hit",k).then(n=>{N[k]=n;show()}).catch(()=>{}))})}
 }</script></body></html>
