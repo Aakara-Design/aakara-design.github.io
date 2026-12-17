@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Aakara</title>
+<meta name="claude:search" content="Aakara is a one-page website for previewing and downloading five free Kannada font families: Padmapura Kannada, Adike Kannada, Kuncha Kannada, Baara Kannada and Aralu Kannada. Visitors type their own words, change the font, size and colours, then download. Bright yellow and deep red, with large ornamental Kannada lettering. A type foundry or font download page.">
+<meta name="description" content="Aakara (ಆಕಾರ): free Kannada design resources, starting with five original fonts. Padmapura Kannada, Adike Kannada, Kuncha Kannada, Baara Kannada and Aralu Kannada. Free for personal and commercial use.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23A3152A'/%3E%3Cpath d='M16 4c5 6 8 10 8 15a8 8 0 0 1-16 0c0-5 3-9 8-15z' fill='%23FFC81E'/%3E%3Cpath d='M16 13c2 3 3 5 3 7a3 3 0 0 1-6 0c0-2 1-4 3-7z' fill='%23A3152A'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:AK;src:url(fonts/AraluKannada-Light.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:AK;src:url(fonts/AraluKannada-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:AK;src:url(fonts/AraluKannada-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:AK;src:url(fonts/AraluKannada-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:GR;src:url(fonts/BaaraKannada-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:GC;src:url(fonts/BaaraKannada-Carved.woff2) format("woff2");font-display:swap}
+@font-face{font-family:GG;src:url(fonts/BaaraKannada-Gopura.woff2) format("woff2");font-display:swap}
+@font-face{font-family:PR;src:url(fonts/PadmapuraKannada-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:PS;src:url(fonts/PadmapuraKannada-Solid.woff2) format("woff2");font-display:swap}
+@font-face{font-family:PI;src:url(fonts/PadmapuraKannada-Inlay.woff2) format("woff2");font-display:swap}
+@font-face{font-family:AD;src:url(fonts/AdikeKannada-Thin.woff2) format("woff2");font-weight:100;font-display:swap}
+@font-face{font-family:AD;src:url(fonts/AdikeKannada-Light.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:KU;src:url(fonts/KunchaKannada-Regular.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light;--y:#FFC81E;--r:#A3152A;--d:#3B0A12;--w:#fff}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--y);color:var(--d);font:17px/1.55 AK,"Noto Sans Kannada",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+h2{font-size:clamp(32px,4.4vw,50px);line-height:1.15;margin:0;font-weight:700}p{margin:.6em 0;max-width:62ch}a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 24px;border-radius:8px;background:var(--b,var(--r));color:var(--bi,#fff);font-weight:700;text-decoration:none}.btn:hover{filter:brightness(1.12)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.duo{position:relative;display:inline-block;font-family:PS;color:var(--a)}.duo::after{content:attr(data-t);position:absolute;inset:0 auto auto 0;font-family:PI;color:var(--i);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+header{display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center;padding:14px max(5vw,16px)}header b{font-size:21px;margin-right:auto}.nm span{font:30px/1.5 KU;color:var(--r);margin-right:10px;vertical-align:-2px}header a{padding:10px 0;text-decoration:none}header a:hover{text-decoration:underline}@media(max-width:520px){header{gap:0 18px;font-size:16px}header b{flex:1 0 100%}}
+.hero{padding:0 max(5vw,16px) clamp(34px,5vw,64px);text-align:center}.hero .duo{font-size:clamp(96px,27vw,410px);line-height:1.42;--a:var(--r);--i:var(--y);white-space:nowrap}
+.hero h1{font-size:clamp(32px,4.4vw,52px);line-height:1.15;margin:0}.hero p{margin:10px auto 22px;font-size:19px}
+</style>
+<header><b class="nm"><span lang="kn">ಆಕಾರ</span> Aakara</b><a href="#try">Try</a><a href="#fonts">Fonts</a><a href="#install">Install</a><a href="#licence">Licence</a></header>
+<section class="hero"><div class="duo" data-t="ಕನ್ನಡ" role="img" aria-label="The word Kannada set in Padmapura Kannada">ಕನ್ನಡ</div>
+<h1>Free Kannada design</h1><p>ಕನ್ನಡಕ್ಕಾಗಿ ಉಚಿತ ವಿನ್ಯಾಸ. Start with five original typefaces for titles, posters and paragraphs. Free for personal and commercial work.</p><a class="btn" href="#fonts">See the downloads</a></section>
+
+<style>
+#try{background:var(--r);color:#fff}.bar{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:end;margin:22px 0}.bar label{display:grid;gap:5px;font-size:15px}.bar .grow{flex:1 1 320px}
+input,select{font:17px AK,"Noto Sans Kannada",sans-serif;min-height:48px;border:0;border-radius:8px;padding:6px 14px;background:#fff;color:var(--d);width:100%}input[type=range]{padding:0;background:none;accent-color:var(--y);width:180px}input[type=color]{width:60px;padding:5px}
+.out{border-radius:10px;padding:26px clamp(14px,3vw,40px);min-height:300px;overflow-x:auto;display:grid;align-items:center;outline-offset:-3px}.out>div{line-height:1.85;overflow-wrap:anywhere}
+.out .duo{white-space:nowrap}.say{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.say button{font:17px AK,sans-serif;min-height:44px;padding:4px 16px;border-radius:8px;border:1.5px solid #ffffff80;background:none;color:#fff;cursor:pointer}.say button:hover{background:#ffffff22}
+</style>
+<section class="band" id="try"><div class="in"><h2>Type your own words</h2>
+<div class="bar"><label class="grow">Your text<input id="txt" value="ಶ್ರೀ ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯ" maxlength="160" lang="kn"></label>
+<label class="grow" style="flex-basis:230px">Font<select id="fnt"></select></label><label>Size<input type="range" id="siz" min="28" max="260" value="120"></label>
+<label>Letters<input type="color" id="c1" value="#7a1f16"></label><label>Background<input type="color" id="c2" value="#ffc81e"></label><label id="l3">Petals<input type="color" id="c3" value="#ffc81e"></label></div>
+<div class="out" id="out" tabindex="0" aria-label="Preview"></div><div class="say" id="say"></div></div></section>
+
+<style>
+.f .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 30px;align-items:end}.f .big{line-height:1.55;margin:18px 0 4px;white-space:nowrap;overflow-x:auto;overflow-y:hidden}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:24px 40px;margin-top:22px}.st div{border-top:2px solid currentColor;padding-top:10px}.st span{display:block;line-height:1.6;font-size:clamp(44px,4.6vw,60px);white-space:nowrap}.st small{font-size:15px}
+.tag{font-size:15px;opacity:.9;margin:0}.para{columns:2 340px;column-gap:48px;font-size:22px;line-height:1.7}.para p{margin:0;max-width:none}
+@media(max-width:640px){.f .top{grid-template-columns:1fr}}
+</style>
+<div id="fonts">
+<section class="band f" style="background:#3B0A12;color:#FFE9B0;--b:#FFC81E;--bi:#3B0A12"><div class="in">
+<div class="top"><div><h2>Padmapura Kannada</h2><p>Temple lettering with lotus petals carved along every stroke. For temple names, invitations and large titles, 100 px and up.</p><p class="tag">Version 1.0, three styles</p></div><a class="btn" data-dl href="downloads/PadmapuraKannada-1.0.zip" download>Download, 2.8 MB</a></div>
+<div class="big" style="font:clamp(38px,11.4vw,176px)/1.6 PR;color:#FFC81E">ಪದ್ಮಪುರ ಹಂಪಿ</div>
+<div class="st"><div><span style="font-family:PR">ದೇವಾಲಯ</span><small>Regular: carved petals</small></div><div><span style="font-family:PS">ದೇವಾಲಯ</span><small>Solid: for smaller sizes</small></div><div><span><i class="duo" style="font-style:normal;--a:#E5533D;--i:#FFE9B0" data-t="ದೇವಾಲಯ">ದೇವಾಲಯ</i></span><small>Solid with Inlay on top: two colours</small></div></div></div></section>
+
+<section class="band f" style="background:#1C4A2A;color:#FFF3C4;--b:#FFC81E;--bi:#1C4A2A"><div class="in">
+<div class="top"><div><h2>Adike Kannada</h2><p>Very tall, slim letters shaped like arecanut palms, with ringed trunks, fronds and nut bunches. <b>For titles only, not paragraphs.</b> Use it at 70 px or larger for farm brands, posters, packaging and Malnad themes.</p><p class="tag">Title font, version 0.9.1 beta, two light weights</p></div><a class="btn" data-dl href="downloads/AdikeKannada-0.9.1-beta.zip" download>Download, 0.5 MB</a></div>
+<div class="big" style="font:300 clamp(48px,15vw,220px)/1.9 AD;color:#FFC81E">ಅಡಿಕೆ ತೋಟ ದವನ</div>
+<div class="st"><div><span style="font:300 clamp(44px,5.6vw,74px)/1.9 AD">ಮಲೆನಾಡು ಬದುಕು</span><small>Light</small></div><div><span style="font:100 clamp(44px,5.6vw,74px)/1.9 AD">ಮಲೆನಾಡು ಬದುಕು</span><small>Thin</small></div></div></div></section>
+
+<section class="band f" style="background:#F0703A;color:#2A0A0C;--b:#2A0A0C;--bi:#fff"><div class="in">
+<div class="top"><div><h2>Kuncha Kannada</h2><p>Thick, playful brush lettering with swinging curves. For logos, T-shirts, film titles, cafes and social posts.</p><p class="tag">Title font, version 0.9 beta, one style</p></div><a class="btn" data-dl href="downloads/KunchaKannada-0.9-beta.zip" download>Download, 0.6 MB</a></div>
+<div class="big" style="font:clamp(48px,14.5vw,205px)/1.6 KU">ಮೈಸೂರು ಕಾಫಿ</div>
+<div class="st"><div><span style="font-family:KU">ನಮ್ಮ ಬೆಂಗಳೂರು</span><small>City names and T-shirts</small></div><div><span style="font-family:KU">ಕನ್ನಡ ಹಬ್ಬ</span><small>Festival posters</small></div></div></div></section>
+
+<section class="band f" style="background:#FFC81E;color:#3B0A12"><div class="in">
+<div class="top"><div><h2>Baara Kannada</h2><p>Pillar stems, temple eaves and small kalashas. Easier to read than Padmapura, so it suits headings, signboards and wedding cards.</p><p class="tag">Version 0.9 beta, three styles</p></div><a class="btn" data-dl href="downloads/BaaraKannada-0.9-beta.zip" download>Download, 0.3 MB</a></div>
+<div class="big" style="font:clamp(38px,13.5vw,190px)/1.6 GG;color:#A3152A">ರಥ ನಗರ ಪದ</div>
+<div class="st"><div><span style="font-family:GR">ಬೇಲೂರು</span><small>Regular</small></div><div><span style="font-family:GC">ಬೇಲೂರು</span><small>Carved: a chiselled inner line</small></div><div><span style="font-family:GG">ದವನ ಕನಕ</span><small>Gopura: a tower on the letters</small></div></div></div></section>
+
+<section class="band f" style="background:#fff;color:#3B0A12"><div class="in">
+<div class="top"><div><h2>Aralu Kannada</h2><p>A clean, rounded family for paragraphs, apps and everyday design. This whole page is set in it.</p><p class="tag">Version 0.9 beta, four weights</p></div><a class="btn" data-dl href="downloads/AraluKannada-0.9-beta.zip" download>Download, 0.6 MB</a></div>
+<div class="big" style="font:700 clamp(38px,13.5vw,190px)/1.5 AK">ಅರಳು ಕನ್ನಡ</div>
+<div class="para" lang="kn"><p>ಹಂಪಿಯ ಶ್ರೀ ವಿರೂಪಾಕ್ಷ ದೇವಸ್ಥಾನವು ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ಅದ್ಭುತ ವಾಸ್ತುಶಿಲ್ಪಕ್ಕೆ ಸಾಕ್ಷಿಯಾಗಿದೆ. ತುಂಗಭದ್ರಾ ನದಿಯ ದಡದಲ್ಲಿರುವ ಈ ಕ್ಷೇತ್ರಕ್ಕೆ ಪ್ರತಿವರ್ಷ ಲಕ್ಷಾಂತರ ಭಕ್ತರು ಭೇಟಿ ನೀಡುತ್ತಾರೆ. ಕಲ್ಲಿನ ಕಂಬಗಳ ಮೇಲಿನ ಸೂಕ್ಷ್ಮ ಕೆತ್ತನೆಗಳು ಶಿಲ್ಪಿಗಳ ಕೌಶಲ್ಯವನ್ನು ಪ್ರದರ್ಶಿಸುತ್ತವೆ.</p></div>
+<div class="st" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))"><div><span style="font-weight:300">ನಮಸ್ಕಾರ</span><small>Light</small></div><div><span>ನಮಸ್ಕಾರ</span><small>Regular</small></div><div><span style="font-weight:500">ನಮಸ್ಕಾರ</span><small>Medium</small></div><div><span style="font-weight:700">ನಮಸ್ಕಾರ</span><small>Bold</small></div></div></div></section></div>
+
+<style>.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 48px;margin-top:24px}h3{font-size:22px;margin:0 0 4px}.how p{margin:0}
+footer{background:#3B0A12;color:#FFE9B0;padding:30px max(5vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}
+#note{position:fixed;left:16px;right:16px;bottom:16px;margin:auto;max-width:560px;background:#fff;color:#3B0A12;padding:14px 20px;border-radius:8px;box-shadow:0 8px 30px #0006}</style>
+<section class="band" id="install" style="background:#FFE48A"><div class="in"><h2>Install in a minute</h2><div class="how">
+<div><h3>Windows</h3><p>Unzip the file. In the ttf folder, select the fonts, right-click and choose Install.</p></div>
+<div><h3>Mac</h3><p>Unzip the file, open each font in the ttf folder and click Install.</p></div>
+<div><h3>Photopea</h3><p>Open a document, then load the .ttf file into Photopea and pick it in the font menu.</p></div>
+<div><h3>Photoshop and Illustrator</h3><p>Turn on the World-Ready or Indic text composer, or joined letters like ಕ್ಷ will split apart.</p></div>
+<div><h3>Websites</h3><p>Copy the web folder to your site and link its CSS file. The fonts are included as small WOFF2 files.</p></div>
+<div><h3>Line spacing</h3><p>Kannada needs room below. Use 1.4 times the font size for Aralu Kannada and 1.6 to 1.9 for the decorative fonts.</p></div></div></div></section>
+<section class="band" id="licence" style="background:#A3152A;color:#fff"><div class="in"><h2>Free, including for business</h2><p style="font-size:20px">Use these fonts in logos, films, print, apps and websites at no cost. You can share and modify them under the <a href="OFL.txt">SIL Open Font License 1.1</a>. The one thing you can't do is sell the font files on their own.</p><p>Fonts marked beta are still being proofread, so check important words before printing.</p></div></section>
+<footer><div class="in"><span>ಆಕಾರ · Aakara</span><span>ಕನ್ನಡಕ್ಕಾಗಿ, ಉಚಿತವಾಗಿ</span><a href="#try">Back to the tester</a></div></footer>
+<div id="note" role="status" hidden></div>
+
+<script>{
+const $=i=>document.getElementById(i),F=[["Padmapura Kannada, two colours","duo"],["Padmapura Kannada Regular","PR"],["Padmapura Kannada Solid","PS"],["Adike Kannada Light","AD",300],["Adike Kannada Thin","AD",100],["Kuncha Kannada Regular","KU"],["Baara Kannada Regular","GR"],["Baara Kannada Carved","GC"],["Baara Kannada Gopura","GG"],["Aralu Kannada Light","AK",300],["Aralu Kannada Regular","AK",400],["Aralu Kannada Medium","AK",500],["Aralu Kannada Bold","AK",700]];
+F.forEach((f,i)=>$("fnt").add(new Option(f[0],i)));
+for(const t of["ಕರ್ನಾಟಕ ರಾಜ್ಯೋತ್ಸವ","ಶುಭ ವಿವಾಹ","ನಮ್ಮ ಬೆಂಗಳೂರು","ಲಕ್ಷ್ಮೀ ಪೂಜೆ","ರಾಷ್ಟ್ರ"]){const b=document.createElement("button");b.textContent=t;b.onclick=()=>{$("txt").value=t;draw()};$("say").append(b)}
+const ids=["txt","fnt","siz","c1","c2","c3"];
+function draw(){const f=F[$("fnt").value]||F[0],o=$("out"),d=document.createElement("div"),t=$("txt").value||"ಕನ್ನಡ",duo=f[1]=="duo";
+d.textContent=t;d.style.fontSize=`min(${$("siz").value}px,${duo?"60vw":"44vw"})`;
+if(duo){d.className="duo";d.dataset.t=t;d.style.setProperty("--a",$("c1").value);d.style.setProperty("--i",$("c3").value);d.style.width="max-content"}else{d.style.fontFamily=f[1];d.style.fontWeight=f[2]||400;d.style.color=$("c1").value}
+o.style.background=$("c2").value;$("l3").hidden=!duo;$("l3").style.display=duo?"":"none";o.replaceChildren(d);if(duo){const c=getComputedStyle(o),w=o.clientWidth-parseFloat(c.paddingLeft)*2;if(d.offsetWidth>w)d.style.fontSize=Math.max(24,parseFloat(getComputedStyle(d).fontSize)*w/d.offsetWidth*.99)+'px'}}
+ids.forEach(i=>$(i).addEventListener("input",draw));draw();document.fonts?.ready.then(draw);addEventListener("resize",draw);
+const hot=window.claude?.hot;hot?.snapshot?.(()=>Object.fromEntries(ids.map(i=>[i,$(i).value])));hot?.ready?.(s=>{ids.forEach(i=>{if(s?.[i]!=null)$(i).value=s[i]});draw()});
+document.querySelectorAll("[data-dl],a[href='OFL.txt']").forEach(a=>a.addEventListener("click",e=>{if(!window.claude)return;e.preventDefault();$("note").textContent="This is a private preview. This link works once the website is on its own web address.";$("note").hidden=false;setTimeout(()=>$("note").hidden=true,6000)}));
+}</script></body></html>
